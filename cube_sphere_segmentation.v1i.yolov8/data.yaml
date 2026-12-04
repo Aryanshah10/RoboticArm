@@ -1,0 +1,13 @@
+train: ../train/images
+val: ../valid/images
+test: ../test/images
+
+nc: 2
+names: ['cube', 'sphere']
+
+roboflow:
+  workspace: eshikas-workspace-cyv2c
+  project: cube_sphere_segmentation-mu6i5
+  version: 1
+  license: CC BY 4.0
+  url: https://app.roboflow.com/eshikas-workspace-cyv2c/cube_sphere_segmentation-mu6i5/1
